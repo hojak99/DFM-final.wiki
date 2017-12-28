@@ -7,27 +7,27 @@
 주소 : /main (GET)  
 3. 메인 화면
 
-주소 : /main/calendar (GET)  
+주소 : /calendar (GET)  
 4. 캘린더 화면  
-- 일정 삭제 : /main/calendar (DELETE)  
-- 일정 추가 : /main/calendar (POST)  
-- 일정 수정 : /main/calendar (PUT)  
+- 일정 삭제 : /calendar (DELETE)  
+- 일정 추가 : /calendar (POST)  
+- 일정 수정 : /calendar (PUT)  
 
-주소 : /main/moneybook  
+주소 : /moneybook  
 5. 가계부  
-- 추가 : /main/moneybook (POST)  
-- 삭제 : /main/moneybook (DELETE)  
-- 수정 : /main/moneybook (PUT)  
+- 추가 : /moneybook (POST)  
+- 삭제 : /moneybook (DELETE)  
+- 수정 : /moneybook (PUT)  
   
-주소 : /main/diary   
+주소 : /diary  
 6. 일기장  
-- 추가 : /main/diary(POST)  
-- 삭제 : /main/diary(DELETE)  
-- 수정 : /main/diary(PUT)  
+- 추가 : /diary(POST)  
+- 삭제 : /diary(DELETE)  
+- 수정 : /diary(PUT)  
   
   
-주소 : /main/todo  
+주소 : /todo  
 7. 할 일 리스트  
-- 추가 : /main/todo(POST)  
-- 삭제 : /main/todo(DELETE)  
-- 수정 : /main/todo(PUT)  
+- 추가 : /todo(POST)  
+- 삭제 : /todo(DELETE)  
+- 수정 : /todo(PUT)  
